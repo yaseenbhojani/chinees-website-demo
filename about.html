@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitleAbout">StyleBag - 关于我们</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🛍️</span>
+                <span data-i18n="brandName">StyleBag</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" data-i18n="navHome">首页</a></li>
+                    <li><a href="products.html" data-i18n="navCategories">系列</a></li>
+                    <li><a href="index.html#best-sellers" data-i18n="navHot">热销</a></li>
+                    <li><a href="about.html" class="active" data-i18n="navAbout">关于我们</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="lang-toggle" class="btn-outline">English</button>
+                <div class="cart-icon-wrapper">
+                    <span class="cart-icon">📋</span>
+                    <span id="cart-count" class="cart-count">0</span>
+                </div>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header section">
+        <div class="container text-center">
+            <h1 data-i18n="aboutTitle">我们的故事</h1>
+            <p data-i18n="aboutSubtitle">传承精湛工艺，重新定义现代奢华</p>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="section">
+        <div class="container grid-text-image">
+            <div class="text-content">
+                <h2 data-i18n="storyTitle">源自意大利的设计美学</h2>
+                <p data-i18n="storyText1">StyleBag 成立于 2010 年，致力于为现代女性打造既实用又具艺术感的包袋。我们相信，每一个包袋不仅仅是配饰，更是个性的延伸。</p>
+                <p data-i18n="storyText2">我们的设计团队驻扎在米兰，从经典建筑与现代艺术中汲取灵感。每一块皮革都经过严格筛选，确保即使经过岁月的洗礼，也能散发出独特的韵味。</p>
+            </div>
+            <div class="image-content">
+                <img src="images/hero.png" alt="Our Story" class="rounded-img shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section bg-light">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 data-i18n="contactTitle">联系我们</h2>
+                <p data-i18n="contactDesc">无论是产品咨询还是售后服务，我们随时为您提供帮助。</p>
+                <ul class="contact-list">
+                    <li>📍 <span data-i18n="contactAddr">上海市静安区南京西路 1266 号</span></li>
+                    <li>📧 support@stylebag.com</li>
+                    <li>📞 400-123-4567</li>
+                </ul>
+            </div>
+            <div class="contact-form-wrapper">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label data-i18n="formName">姓名</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="formEmail">邮箱</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="formMessage">留言</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" data-i18n="formSubmit">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🛍️</span>
+                    <h3 data-i18n="brandName">StyleBag</h3>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html" data-i18n="navHome">首页</a>
+                    <a href="products.html" data-i18n="navCategories">分类</a>
+                    <a href="index.html#best-sellers" data-i18n="navHot">热销</a>
+                    <a href="about.html" data-i18n="navAbout">关于我们</a>
+                </div>
+                <div class="social-icons">
+                    <span>WeChat</span>
+                    <span>Weibo</span>
+                    <span>Douyin</span>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 <span data-i18n="brandName">StyleBag</span>. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Sent successfully!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

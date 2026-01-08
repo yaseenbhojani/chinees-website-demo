@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="pageTitle">极速购 - 一站式购物体验</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header-container">
+        <a href="#" class="logo">
+          <span class="logo-icon">🛍️</span>
+          <span data-i18n="brandName">极速购</span>
+        </a>
+        <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active" data-i18n="navHome">首页</a></li>
+                    <li><a href="products.html" data-i18n="navCategories">系列</a></li>
+                    <li><a href="#best-sellers" data-i18n="navHot">热销</a></li>
+                    <li><a href="about.html" data-i18n="navAbout">关于我们</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="lang-toggle" class="btn-outline">English</button>
+                <div class="cart-icon-wrapper">
+                    <span class="cart-icon">📋</span>
+                    <span id="cart-count" class="cart-count">0</span>
+                </div>
+            </div>
+        <button class="mobile-menu-btn">☰</button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="badge" data-i18n="heroBadge">新品上市</span>
+          <h1 data-i18n="heroTitle">一站式购物体验</h1>
+          <p data-i18n="heroSubtitle">高品质商品 · 快速配送 · 超值价格</p>
+          <a href="#best-sellers" class="btn-primary" data-i18n="shopNow"
+            >立即购物</a
+          >
+        </div>
+        <div class="hero-image">
+            <img src="images/hero.png" alt="Shopping Banner" class="hero-banner-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="catTitle">热门分类</h2>
+        <div class="grid-4">
+          <div class="category-card">
+            <div class="cat-icon">👜</div>
+            <h3 data-i18n="catElectronics">电子产品</h3>
+          </div>
+          <div class="category-card">
+            <div class="cat-icon">👛</div>
+            <h3 data-i18n="catFashion">时尚服饰</h3>
+          </div>
+          <div class="category-card">
+            <div class="cat-icon">👝</div>
+            <h3 data-i18n="catHome">家居用品</h3>
+          </div>
+          <div class="category-card">
+            <div class="cat-icon">🎒</div>
+            <h3 data-i18n="catBeauty">美妆个护</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section id="best-sellers" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title" data-i18n="bestTitle">畅销商品</h2>
+        <div class="grid-4 products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <img src="images/p1.png" alt="Tote" class="product-img">
+                    <div class="product-info">
+                        <h3 data-i18n="prod1Name">经典牛皮托特包</h3>
+                        <p class="price">MOQ: 100 pcs</p>
+                        <button class="btn-sm add-to-cart-btn" data-id="1" data-i18n="addToCart">加入购物车</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <img src="images/p2.png" alt="Shoulder Bag" class="product-img">
+                    <div class="product-info">
+                        <h3 data-i18n="prod2Name">链条菱格单肩包</h3>
+                        <p class="price">MOQ: 200 pcs</p>
+                        <button class="btn-sm add-to-cart-btn" data-id="2" data-i18n="addToCart">加入购物车</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <img src="images/p3.png" alt="Clutch" class="product-img">
+                    <div class="product-info">
+                        <h3 data-i18n="prod3Name">丝绒晚宴手拿包</h3>
+                        <p class="price">MOQ: 500 pcs</p>
+                        <button class="btn-sm add-to-cart-btn" data-id="3" data-i18n="addToCart">加入购物车</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <img src="images/p4.png" alt="Backpack" class="product-img">
+                    <div class="product-info">
+                        <h3 data-i18n="prod4Name">极简设计双肩包</h3>
+                        <p class="price">MOQ: 100 pcs</p>
+                        <button class="btn-sm add-to-cart-btn" data-id="4" data-i18n="addToCart">加入购物车</button>
+                    </div>
+                </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="why-us" class="section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">🚚</div>
+            <h3 data-i18n="featDelivery">快速配送</h3>
+            <p data-i18n="featDeliveryDesc">全场包邮，24小时极速发货</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🔒</div>
+            <h3 data-i18n="featSecure">安全支付</h3>
+            <p data-i18n="featSecureDesc">支持多种支付方式，保障资金安全</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⭐</div>
+            <h3 data-i18n="featQuality">高品质保证</h3>
+            <p data-i18n="featQualityDesc">精选全球好物，正品保障</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💬</div>
+            <h3 data-i18n="featSupport">客户支持</h3>
+            <p data-i18n="featSupportDesc">7x24小时在线客服为您服务</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter section">
+      <div class="container newsletter-container">
+        <div class="newsletter-content">
+          <h2 data-i18n="newsTitle">订阅我们的优惠信息</h2>
+          <p data-i18n="newsDesc">第一时间获取最新折扣和新品资讯</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault();">
+            <input
+              type="email"
+              placeholder="输入您的邮箱地址"
+              data-i18n-placeholder="emailPlaceholder"
+            />
+            <button type="submit" class="btn-primary" data-i18n="subscribe">
+              订阅优惠
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <span class="logo-icon">🛍️</span>
+            <h3 data-i18n="brandName">极速购</h3>
+          </div>
+          <div class="footer-links">
+            <a href="#" data-i18n="navHome">首页</a>
+            <a href="#" data-i18n="navCategories">分类</a>
+            <a href="#" data-i18n="navHot">热销</a>
+            <a href="#" data-i18n="navAbout">关于我们</a>
+          </div>
+          <div class="social-icons">
+            <span>WeChat</span>
+            <span>Weibo</span>
+            <span>Douyin</span>
+          </div>
+        </div>
+        <div class="copyright">
+          &copy; 2024 <span data-i18n="brandName">极速购</span>. All rights
+          reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Added to cart!</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
